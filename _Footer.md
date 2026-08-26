@@ -1,0 +1,1 @@
+JSLab is MIT-licensed · [Repository](https://github.com/pavlof01/jslab) · [jslab.su](https://jslab.su) · [API docs](https://jslab.su/api/docs) · Spotted a mistake in these pages? Open an issue or edit the page.
