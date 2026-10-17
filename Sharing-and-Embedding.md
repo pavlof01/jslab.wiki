@@ -69,3 +69,5 @@ The endpoint lives under `/embed`, not `/api`, on purpose: the ingress routes `/
 ## Framing headers
 
 Traefik's `jslab-security-headers` middleware sets `X-Frame-Options: DENY` on every response, which would make the iframes above unrenderable everywhere. A separate ingress for `/embed` swaps in `jslab-embed-headers`, which keeps the rest of the headers and replaces `frameDeny` with `Content-Security-Policy: frame-ancestors *`. Embeds get pasted into arbitrary third-party pages, so the embedder cannot be enumerated; that is acceptable only because nothing under `/embed` is authenticated or state-changing. **Do not put authenticated or destructive UI under `/embed`, and do not widen that middleware's route scope.** See [[Deployment]].
+
+Snippets can carry explanations of their own output that travel with every link above; see [[Output Annotations]].

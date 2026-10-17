@@ -13,6 +13,7 @@
 - [[Trace Service]]
 - [[Frontend]]
 - [[Sharing and Embedding]]
+- [[Output Annotations]]
 - [[Configuration]]
 
 **Working on JSLab**
