@@ -43,7 +43,7 @@ Server-side helpers live in `lib/server/`: `gateway.ts` (URL resolution, header 
 
 ## Samples
 
-`lib/samples.ts` exports two catalogs: `samples` — short snippets (closures, try/catch, typed arrays, async flow, generators, a `d8` native call) — and `v8Samples`, twelve annotated V8-internals examples (Smi vs HeapNumber, holey arrays, the element-kind cascade, `delete` vs `undefined`, dictionary mode, hidden-class order, ConsString, deoptimization, inline caches, `arguments` vs rest, destructuring bytecode) meant to run with `--allow-natives-syntax` and the tracing flags. `lib/v8Intrinsics.ts` documents the `%`-intrinsics the playground's reference panel lists.
+`lib/samples.ts` exports two catalogs: `samples` — short snippets (closures, try/catch, typed arrays, async flow, generators, a `d8` native call) — and `v8Samples`, twelve annotated V8-internals examples (Smi vs HeapNumber, holey arrays, the element-kind cascade, `delete` vs `undefined`, dictionary mode, hidden-class order, ConsString, deoptimization, inline caches, `arguments` vs rest, destructuring bytecode). Each catalog entry carries the V8 flags its sample needs, and loading a sample switches them on; a default sample restores `--print-bytecode` and `--allow-natives-syntax`. A nightly job runs every sample on a real d8 and fails when one of its annotations stops matching. `lib/v8Intrinsics.ts` documents the `%`-intrinsics the playground's reference panel lists.
 
 ## Design system
 

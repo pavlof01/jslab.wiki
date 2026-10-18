@@ -6,11 +6,7 @@ They are meant for articles and teaching: the explanation lives in the snippet, 
 
 ## Quick start
 
-There are three ways in:
-
-- **The help button.** Under the playground output, click **annotations ?**. **Insert template** puts a ready directive above your code; **Load example** opens a snippet that explains real V8 bytecode.
-- **The editor.** Type `@` at the start of an empty line and pick **@annotation**. Tab moves between the fields.
-- **By hand.** Paste this and edit it:
+Paste this into the playground and edit it:
 
 ```js
 /* @annotation
@@ -25,7 +21,9 @@ function add(a, b) {
 add(1, 2);
 ```
 
-Run it with V8 and `--print-bytecode`, then click the framed **Add** in the output.
+Run it with V8 and `--print-bytecode` (on by default), then click the framed **Add** in the output.
+
+For worked examples, open **v8 internals** in the playground: every sample there is annotated, and picking one switches on the V8 flags it needs.
 
 ## Fields
 

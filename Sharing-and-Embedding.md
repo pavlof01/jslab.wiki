@@ -31,13 +31,13 @@ The embed is the playground without the site chrome, with a back-link that opens
 
 ## Bytecode snapshot
 
-For an article that should show one specific output, the playground offers an **article link** once a run has finished. It points at `/embed/bytecode?b=<snapshot>`, where the snapshot is the run itself, compressed:
+For an article that should show one specific output, the share menu offers **Copy output snapshot link** once the active tab has output from a run. It points at `/embed/bytecode?b=<snapshot>`, where the snapshot is the run itself — the code and flags that ran, not later edits in the editor — compressed:
 
 ```
 { code, engine, flags, output, stderr?, title? }  →  gzip (CompressionStream)  →  base64url, with a version prefix
 ```
 
-The page renders the source above the highlighted dump, `stderr` under it when non-empty, and an "Open in JSLab" button that rebuilds the playground state; a payload that does not decode gets an error state. Compression happens in the browser, and a browser without `CompressionStream` falls back to an uncompressed encoding the page also accepts.
+The page renders the engine's name, the caption when there is one, the highlighted dump with the snapshot code's [[Output Annotations]] applied, `stderr` under it when non-empty, and an "Open in JSLab" link that rebuilds the playground state. The source itself is not shown. A payload that does not decode gets an error state. Compression happens in the browser, and a browser without `CompressionStream` falls back to an uncompressed encoding the page also accepts.
 
 ## oEmbed
 
